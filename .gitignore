@@ -1,0 +1,4 @@
+.ami_id
+.instance_id
+.sg_id
+*.pem
